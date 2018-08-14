@@ -1,0 +1,1 @@
+![ERD MODEL CENTRAL PIZZA](https://trello-attachments.s3.amazonaws.com/59aac26bd2a54f10cf486bf8/5aa84b9ef933b9761fb3d894/11a061b8286badec972953bdbdc750a2/er_central_pizza.png)
