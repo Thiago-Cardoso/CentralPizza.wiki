@@ -20,3 +20,6 @@ Generate task for user create
 
 Generate task for user create
 `docker-compose run website bundle exec rails g task position create`
+
+Generate scaffold for table model
+`docker-compose run website bundle exec rails g scaffold table description status:boolean`
