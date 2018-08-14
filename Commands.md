@@ -23,3 +23,6 @@ Generate task for user create
 
 Generate scaffold for table model
 `docker-compose run website bundle exec rails g scaffold table description status:boolean`
+
+Unit Test in table model
+`docker-compose run website bundle exec rspec spec/models/table_spec.rb`
