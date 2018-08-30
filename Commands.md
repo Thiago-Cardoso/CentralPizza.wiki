@@ -26,3 +26,6 @@ Generate scaffold for table model
 
 Unit Test in table model
 `docker-compose run website bundle exec rspec spec/models/table_spec.rb`
+
+Controller Test
+`docker-compose run --rm website bundle exec rspec spec/controllers/category_products_controller_spec.rb`
