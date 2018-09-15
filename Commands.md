@@ -31,4 +31,4 @@ Controller Test
 `docker-compose run --rm website bundle exec rspec spec/controllers/category_products_controller_spec.rb`
 
 Model Test with FactoryBot
-docker-compose run --rm website bundle exec rspec spec/models/order_report_spec.rb
+`docker-compose run --rm website bundle exec rspec spec/models/order_report_spec.rb`
