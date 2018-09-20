@@ -32,3 +32,8 @@ Controller Test
 
 Model Test with FactoryBot
 `docker-compose run --rm website bundle exec rspec spec/models/order_report_spec.rb`
+
+
+***
+Running the rake tasks to clean data and populate with faker values
+`docker-compose run --rm website bundle exec rails clean_setup:populate_models`
